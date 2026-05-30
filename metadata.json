@@ -1,0 +1,6 @@
+{
+  "name": "Struckbucks Coffee & AI Optimization Suite",
+  "description": "An immersive customer-facing coffee experience paired with a professional, AI-powered business CRO dashboard focusing on conversion funnels, Gemini copy generators, and feedback loops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
